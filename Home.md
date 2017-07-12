@@ -3,7 +3,7 @@ Welcome to the gardenmesh wiki!
 # components
 These are the components that we currently use to gardenmesh - 
 
-* Microcontroller & Wifi: ESP2866
+* Microcontroller & Wifi: ESP2866 https://www.amazon.com/Makerfocus-NodeMcu-Development-ESP8266-ESP-12F/dp/B01N3P763C/ref=sr_1_2?ie=UTF8&qid=1499834516&sr=8-2&keywords=wemos+d1+mini
 * Humidity & Temperature Sensor: RHT03 (also known by DHT-22) 
    https://www.sparkfun.com/products/10167
    - Technical details:
