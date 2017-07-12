@@ -1,5 +1,7 @@
 Welcome to the gardenmesh wiki!
 
+For overview, see [README.md](../blob/master/README.md).
+
 # components
 These are the components that we currently use to gardenmesh - 
 
